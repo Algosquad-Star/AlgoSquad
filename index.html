@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoSquad</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <!-- LOGO -->
+        <div class="logo" id="logoBtn">
+            <img src="images/logo AlgoSquad PNG.png" alt="Logo AlgoSquad">
+        </div>
+
+        <!-- RECHERCHE -->
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Rechercher...">
+            <i class="fa-solid fa-magnifying-glass" id="searchBtn"></i>
+        </div>
+
+        <!-- MENU BURGER -->
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <!-- NAVIGATION -->
+<nav class="navbar" id="navbar">
+    <ul class="nav">
+
+        <li><a href="#home">Home</a></li>
+
+        <!-- APP -->
+        <li class="dropdown">
+
+    <button class="dropdown-btn">
+        App
+    </button>
+
+    <ul class="dropdown-menu app-menu">
+
+        <!-- APPLICATION 1 -->
+
+        <li class="app-item">
+
+            <img
+            src="images/Ichiraku.png"
+            alt="Ichiraku Logo"
+            class="app-logo">
+
+            <div class="app-info">
+
+                <h4>Ichiraku</h4>
+
+                <p>Version PC</p>
+
+            </div>
+
+            <a href="APK/Ichiraku.exe"
+            download="Ichiraku.exe"
+            class="download-btn">
+
+                Télécharger
+
+            </a>
+
+        </li>
+
+
+        <!-- APPLICATION 2 -->
+
+        <li class="app-item">
+
+            <img
+            src="images/player-logo.png"
+            alt="Player Logo"
+            class="app-logo">
+
+            <div class="app-info">
+
+                <h4>AlgoPlayer</h4>
+
+                <p>Application multimédia</p>
+
+            </div>
+
+            <a href="apps/AlgoPlayer.exe"
+            download="AlgoPlayer.exe"
+            class="download-btn">
+
+                Télécharger
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</li>
+        <!-- MUSIC -->
+        <li class="dropdown">
+            <button class="dropdown-btn">Music</button>
+
+            <ul class="dropdown-menu">
+
+                <li class="music-item">
+
+                    <p>Fire within[Respha]</p>
+
+                    <audio controls>
+                        <source src="Zik/Fire within[Respha].mp3" type="audio/mpeg">
+                    </audio>
+
+                    <a href="Zik/Fire within[Respha].mp3" download class="download-btn">
+                        Télécharger
+                    </a>
+
+                </li>
+
+                <li class="music-item">
+
+                    <p>Music 2</p>
+
+                    <audio controls>
+                        <source src="music/music2.mp3" type="audio/mpeg">
+                    </audio>
+
+                    <a href="music/music2.mp3" download class="download-btn">
+                        Télécharger
+                    </a>
+
+                </li>
+
+            </ul>
+        </li>
+
+        <li><a href="#" id="aboutBtn">À propos</a></li>
+
+    </ul>
+</nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="landing-page" id="home">
+        <div class="overlay">
+            <h1>Bienvenue chez AlgoSquad</h1>
+            <p>Développement • Innovation • Créativité</p>
+            <div class="boutons">
+                <button class="btn1" id="projetsBtn">Nos projets</button>
+                <button class="btn2" id="contactBtn">Contact</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MODAL CREATEURS ================= -->
+
+    <div class="modal" id="teamModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2>Les Créateurs du Site</h2>
+            <div class="team-container">
+
+               <div class="member-card">
+
+    <img src="images/BEK.jpeg" alt="Membre 1" class="member-image">
+
+    <h3>OSSANGO Vasthi Julie</h3>
+
+    <p>
+        Chef de projet et responsable innovation.
+    </p>
+
+    <button class="more-btn"
+        onclick="openCreatorModal(
+        'OSSANGO Vasthi Julie',
+        'Coordinatrice des projets *AlgoSquad* et responsable des stratégies numériques, Développeuse web et designer graphique. Créative, passionnée et déterminée à transformer les idées en projets innovants et inspirants.',
+        'images/BEK.jpeg'
+    )">
+        Plus
+    </button>
+
+</div>
+
+
+<div class="member-card">
+
+    <img src="images/TEK.jpg"
+    class="member-image"
+
+    onclick="openCreatorModal(
+    'TSOUMOU Eliel',
+    'images/TEK.jpg'
+    )">
+
+    <h3>TSOUMOU Eliel (Tek)</h3>
+
+    <p>
+        Beatmaker - Designer - Dev Front-End.
+    </p>
+
+    <button class="more-btn"
+
+    onclick="openCreatorModal(
+    'TSOUMOU Eliel (Tek)',
+    'Concepteur du logo et designer de la plateforme *AlgoSquad*. Passionné par la création visuelle, le design moderne et les expériences numériques créatives.',
+    'images/TEK.jpg'
+    )">
+
+        Plus
+
+    </button>
+
+</div>
+
+
+<div class="member-card">
+
+    <img src="images/Leo.jpg" alt="Membre 3" class="member-image">
+
+    <h3>NTSENDO Lionel (Respha)</h3>
+
+    <p>
+        Dev Back-End - Ingénieur Systèmes, Réseaux & Data.
+    </p>
+
+    <button class="more-btn"
+        onclick="openCreatorModal(
+        'NTSENDO Lionel (Respha)',
+        'Assure la logique invisivle des plateformes(gestion des bases de données, dev côté serveur, sécurité, performances et stabilité des systèmes...) en passant par admnistration systèmes et Réseaux , tout en apportant une touche visuelle moderne et professionnelle.',
+        'images/Leo.jpg'
+    )">
+        Plus
+    </button>
+
+</div>
+
+
+<div class="member-card">
+
+    <img src="images/FRK.jpg" alt="Membre 4" class="member-image">
+
+    <h3>ESSIE OKO Francky</h3>
+
+    <p>
+        Intégrateur Web.
+    </p>
+
+    <button class="more-btn"
+        onclick="openCreatorModal(
+        'ESSIE OKO Francky',
+        'Passionné par le digital, la création web et le design. Beaucoup investis dans le développement de sites modernes, simples et efficaces. Transforme les idées en expériences web attractives et fonctionnelles.',
+        'images/FRK.jpg'
+    )">
+        Plus
+    </button>
+
+</div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= SECTION PROJETS ================= -->
+
+    <section class="projects-section hidden-section" id="projects">
+        <div class="section-header">
+            <h2>Nos Projets</h2>
+            <button class="close-section" onclick="closeSection('projects')">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="projects-container">
+
+            <div class="project-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Projet Web</h3>
+                <p>Création de sites web modernes, dynamiques et entièrement responsives, adaptés à tous les types d’écrans (ordinateur, tablette, mobile). Nous concevons des interfaces ergonomiques, esthétiques et performantes, avec une expérience utilisateur fluide et intuitive.</p>
+            </div>
+
+            <div class="project-card">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <h3>Application Mobile</h3>
+                <p>Développement d’applications Android modernes et performantes, conçues pour répondre aux besoins des utilisateurs. Nous créons des interfaces simples, rapides et optimisées, avec une attention particulière portée à l’ergonomie et à la stabilité.</p>
+            </div>
+
+            <div class="project-card">
+                <i class="fa-solid fa-music"></i>
+                <h3>Studio Music</h3>
+                <p>Production audio créative incluant la composition, le mixage et la création de contenus musicaux originaux. Nous travaillons sur des sons modernes et immersifs adaptés aux projets numériques, vidéos ou plateformes multimédias.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SECTION CONTACT ================= -->
+
+    <section class="contact-section hidden-section" id="contact">
+        <div class="section-header">
+            <h2>Contactez-nous</h2>
+            <button class="close-section" onclick="closeSection('contact')">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="contact-container">
+
+            <div class="contact-card">
+                <i class="fa-solid fa-envelope"></i>
+                <p>algosquad4@gmail.com</p>
+                
+                <a href="contact.html" class="contact-btn">Écrivez-nous</a>
+            </div>
+
+            <div class="contact-card">
+                <i class="fa-solid fa-phone"></i>
+                <p>+242064018329</p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <p>ESGAE<br>Brazzaville - Congo</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SECTION À PROPOS ================= -->
+
+    <section class="about-section hidden-section" id="about">
+
+        <div class="section-header">
+            <h2>À Propos d'AlgoSquad</h2>
+            <button class="close-section" onclick="closeSection('about')">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- HISTOIRE -->
+        <div class="about-block">
+            <div class="about-icon">
+                <i class="fa-solid fa-timeline"></i>
+            </div>
+            <div class="about-text">
+                <h3>Notre Histoire</h3>
+                <p>
+                    AlgoSquad est né le "05 décembre 2025" de la rencontre de quatre esprits passionnés par
+                    l'informatique et la création numérique, réunis au sein d'un même
+                    parcours académique à l'ESGAE de Brazzaville. Face à l'essor du numérique en
+                    Afrique et au manque de solutions locales adaptées, nous avons décidé
+                    de transformer notre passion en projet concret. Ce site est notre
+                    première vitrine — un point de départ pour une aventure qui ne fait
+                    que commencer.
+                </p>
+            </div>
+        </div>
+
+        <!-- VISION -->
+        <div class="about-block reverse">
+            <div class="about-icon">
+                <i class="fa-solid fa-eye"></i>
+            </div>
+            <div class="about-text">
+                <h3>Notre Vision</h3>
+                <p>
+                    Notre vision est de devenir une référence technologique en Afrique
+                    centrale, en proposant des solutions numériques accessibles, modernes
+                    et adaptées aux réalités locales. Nous croyons que l'innovation n'a
+                    pas de frontières géographiques, et que chaque ligne de code peut
+                    contribuer à bâtir un avenir meilleur pour notre communauté.
+                    AlgoSquad, c'est le futur du numérique africain — construit ici,
+                    pensé pour le monde.
+                </p>
+            </div>
+        </div>
+
+        <!-- COMPÉTENCES -->
+        <div class="about-skills-section">
+            <h3>Compétences Maîtrisées</h3>
+            <div class="skills-grid">
+
+                <div class="skill-item">
+                    <i class="fa-brands fa-html5"></i>
+                    <span>HTML5</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <span>CSS3</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fa-brands fa-js"></i>
+                    <span>JavaScript</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fa-brands fa-python"></i>
+                    <span>Python</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fa-solid fa-c"></i>
+                    <span>C#</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fa-solid fa-database"></i>
+                    <span>Base de données</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:72%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fa-brands fa-android"></i>
+                    <span>Android</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fa-solid fa-music"></i>
+                    <span>Production Audio</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- TECHNOLOGIES -->
+        <div class="about-tech-section">
+            <h3>Technologies Utilisées</h3>
+            <div class="tech-grid">
+
+                <div class="tech-badge">
+                    <i class="fa-brands fa-html5"></i>
+                    <span>HTML5</span>
+                </div>
+
+                <div class="tech-badge">
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <span>CSS3</span>
+                </div>
+
+                <div class="tech-badge">
+                    <i class="fa-brands fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="tech-badge">
+                    <i class="fa-brands fa-python"></i>
+                    <span>Python</span>
+                </div>
+
+                <div class="tech-badge">
+                    <i class="fa-solid fa-hashtag"></i>
+                    <span>C#</span>
+                </div>
+
+                <div class="tech-badge">
+                    <i class="fa-brands fa-android"></i>
+                    <span>Android Studio</span>
+                </div>
+
+                <div class="tech-badge">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </div>
+
+                <div class="tech-badge">
+                    <i class="fa-solid fa-database"></i>
+                    <span>SQL / MySQL</span>
+                </div>
+
+                <div class="tech-badge">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <span>Figma</span>
+                </div>
+
+                <div class="tech-badge">
+                    <i class="fa-solid fa-headphones"></i>
+                    <span>FL Studio</span>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 AlgoSquad - Tous droits réservés</p>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= SCRIPT ================= -->
+
+    <script>
+
+    // ================= MENU BURGER =================
+
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    menuToggle.addEventListener("click", () => {
+        navbar.classList.toggle("active");
+    });
+
+    // ================= MODAL =================
+
+    const logoBtn = document.getElementById("logoBtn");
+    const modal = document.getElementById("teamModal");
+    const closeModal = document.getElementById("closeModal");
+
+    logoBtn.onclick = () => { modal.style.display = "flex"; };
+    closeModal.onclick = () => { modal.style.display = "none"; };
+    window.onclick = (e) => {
+        if (e.target == modal) modal.style.display = "none";
+    };
+
+    // ================= OUVERTURE DES SECTIONS =================
+
+    const projetsBtn = document.getElementById("projetsBtn");
+    const contactBtn = document.getElementById("contactBtn");
+    const aboutBtn   = document.getElementById("aboutBtn");
+
+    projetsBtn.onclick = () => openSection("projects");
+    contactBtn.onclick = () => openSection("contact");
+    aboutBtn.onclick   = () => openSection("about");
+
+    function openSection(id){
+        closeAllSections();
+        const section = document.getElementById(id);
+        section.style.display = "block";
+        section.scrollIntoView({ behavior:"smooth" });
+        section.classList.add("highlight");
+        setTimeout(() => section.classList.remove("highlight"), 2000);
+    }
+
+    function closeSection(id){
+        document.getElementById(id).style.display = "none";
+    }
+
+    function closeAllSections(){
+        ["projects","contact","about"].forEach(id => {
+            document.getElementById(id).style.display = "none";
+        });
+    }
+
+    // ================= RECHERCHE INTELLIGENTE =================
+
+    const searchBtn = document.getElementById("searchBtn");
+    searchBtn.onclick = performSearch;
+    document.getElementById("searchInput").addEventListener("keypress", function(e){
+        if(e.key === "Enter") performSearch();
+    });
+
+    function performSearch(){
+        const value = document.getElementById("searchInput").value.toLowerCase().trim();
+
+        if(value.includes("projet") || value.includes("site web") ||
+           value.includes("application") || value.includes("portfolio") ||
+           value.includes("musique")){
+            openSection("projects");
+            highlightCards(".project-card");
+            return;
+        }
+
+        if(value.includes("contact") || value.includes("email") ||
+           value.includes("telephone") || value.includes("localisation")){
+            openSection("contact");
+            highlightCards(".contact-card");
+            return;
+        }
+
+        if(value.includes("propos") || value.includes("histoire") ||
+           value.includes("vision") || value.includes("competence") ||
+           value.includes("technologie") || value.includes("equipe")){
+            openSection("about");
+            return;
+        }
+
+        if(value.includes("home")){
+            window.scrollTo({ top:0, behavior:"smooth" });
+            return;
+        }
+
+        alert("Aucun résultat trouvé.");
+    }
+
+    // ================= SURBRILLANCE =================
+
+    function highlightCards(selector){
+        const cards = document.querySelectorAll(selector);
+        cards.forEach(card => {
+            card.classList.add("card-highlight");
+            setTimeout(() => card.classList.remove("card-highlight"), 2000);
+        });
+    }
+// ================= DROPDOWN CLICK =================
+
+const dropdownButtons = document.querySelectorAll(".dropdown-btn");
+
+dropdownButtons.forEach(button => {
+
+    button.addEventListener("click", function(e){
+
+        e.stopPropagation();
+
+        const parent = this.parentElement;
+
+        // fermer les autres menus
+        document.querySelectorAll(".dropdown").forEach(drop => {
+            if(drop !== parent){
+                drop.classList.remove("active");
+            }
+        });
+
+        // ouvrir/fermer menu actuel
+        parent.classList.toggle("active");
+    });
+
+});
+
+// fermer si on clique ailleurs
+document.addEventListener("click", () => {
+
+    document.querySelectorAll(".dropdown").forEach(drop => {
+        drop.classList.remove("active");
+    });
+    
+
+});
+// ================= MODAL CREATEUR =================
+
+const creatorModal = document.getElementById("creatorModal");
+
+const creatorImage = document.getElementById("creatorImage");
+
+const creatorName = document.getElementById("creatorName");
+
+const creatorDescription = document.getElementById("creatorDescription");
+
+const closeCreatorModal = document.getElementById("closeCreatorModal");
+
+
+// ouvrir modal avec détails
+function openCreatorModal(name, description, image){
+
+    creatorName.innerText = name;
+
+    creatorDescription.innerText = description;
+
+    creatorImage.src = image;
+
+    creatorModal.style.display = "flex";
+}
+
+
+// fermer modal
+closeCreatorModal.onclick = () => {
+
+    creatorModal.style.display = "none";
+
+};
+
+
+// fermer en cliquant dehors
+window.addEventListener("click", (e) => {
+
+    if(e.target === creatorModal){
+
+        creatorModal.style.display = "none";
+
+    }
+
+});
+
+
+// ================= IMAGE CLIQUABLE =================
+
+const memberImages = document.querySelectorAll(".member-image");
+
+memberImages.forEach(image => {
+
+    image.addEventListener("click", () => {
+
+        creatorImage.src = image.src;
+
+        creatorName.innerText =
+            image.parentElement.querySelector("h3").innerText;
+
+        creatorDescription.innerText =
+            image.parentElement.querySelector("p").innerText;
+
+        creatorModal.style.display = "flex";
+
+    });
+
+});
+
+    </script>
+<!-- ================= MODAL CREATEUR DETAILS ================= -->
+
+<!-- ================= MODAL CREATEUR ================= -->
+
+<!-- ================= MODAL CREATEUR ================= -->
+
+<div id="creatorModal" class="creator-modal">
+
+    <div class="creator-modal-content">
+
+        <span id="closeCreatorModal">&times;</span>
+
+        <img id="creatorImage" src="">
+
+        <h2 id="creatorName"></h2>
+
+        <p id="creatorDescription"></p>
+
+    </div>
+
+</div>
+</div>
+<script>
+
+function openCreatorModal(name, description, image){
+
+    document.getElementById("creatorModal").style.display = "flex";
+
+    document.getElementById("creatorName").innerText = name;
+
+    document.getElementById("creatorDescription").innerText = description;
+
+    document.getElementById("creatorImage").src = image;
+}
+
+
+document.getElementById("closeCreatorModal").onclick = function(){
+
+    document.getElementById("creatorModal").style.display = "none";
+
+}
+
+
+window.onclick = function(e){
+
+    const modal = document.getElementById("creatorModal");
+
+    if(e.target == modal){
+
+        modal.style.display = "none";
+
+    }
+
+}
+
+</script>
+</body>
+</html>
